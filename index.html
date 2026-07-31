@@ -1,24 +1,162 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Web App</title>
+    <title>忘れ物防止アプリ</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<header>
+    <h1>🎒 忘れ物防止アプリ</h1>
+    <p>学生の毎日の準備をサポートするスマートアプリ</p>
+</header>
+
+
+<section class="container">
+
+
 <div class="card">
-    <h1>Welcome 🚀</h1>
-    <p>My First Web App</p>
 
-    <input id="name" type="text" placeholder="Your name">
+<h2>💡 アプリの目的</h2>
 
-    <button onclick="hello()">Click Me</button>
+<p>
+学校へ通う学生が毎日の忘れ物を減らし、
+安心して学校へ行けるようにするためのアプリです。
+</p>
 
-    <h2 id="result"></h2>
+<p>
+授業時間割に合わせて必要な持ち物を自動で確認し、
+学校生活をサポートします。
+</p>
+
 </div>
+
+
+
+<div class="card">
+
+<h2>⭐ 一番大事なサービス</h2>
+
+<ul>
+
+<li>📚 時間割に合わせた持ち物表示</li>
+
+<li>🔔 登校前通知機能</li>
+
+<li>✅ 持ち物チェックリスト</li>
+
+<li>📱 スマホで簡単確認</li>
+
+</ul>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🔍 競合サービス比較</h2>
+
+
+<table>
+
+<tr>
+<th>サービス</th>
+<th>強み</th>
+<th>弱み</th>
+</tr>
+
+
+<tr>
+<td>Google Keep</td>
+<td>簡単なメモ・チェック管理</td>
+<td>学校専用ではない</td>
+</tr>
+
+
+<tr>
+<td>Microsoft To Do</td>
+<td>通知・タスク管理</td>
+<td>自動判定なし</td>
+</tr>
+
+
+<tr>
+<td>Todoist</td>
+<td>高機能な管理</td>
+<td>初心者には難しい</td>
+</tr>
+
+
+</table>
+
+</div>
+
+
+
+
+
+<div class="card highlight">
+
+<h2>🚀 私のアイデアの強み</h2>
+
+
+<p>
+現在のアプリは一般的なタスク管理が中心です。
+</p>
+
+
+<p>
+しかし、このアプリは学校生活に特化し、
+授業時間割から必要な持ち物を自動表示できます。
+</p>
+
+
+<h3>
+学生専用の忘れ物防止サービス
+</h3>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🎯 お試し機能</h2>
+
+<input id="name" placeholder="名前を入力">
+
+
+<button onclick="check()">
+準備確認
+</button>
+
+
+<h3 id="result"></h3>
+
+
+</div>
+
+
+
+</section>
+
+
+<footer>
+
+<p>
+© 2026 Saithu Yakyaw
+</p>
+
+</footer>
+
 
 <script src="script.js"></script>
 
 </body>
+
 </html>
